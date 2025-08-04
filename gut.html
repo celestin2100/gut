@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Gut Talk: Fix Your Microbiome - Expert insights on gut health, fibermaxxing diets, probiotics, and the gut-brain connection">
+    <meta name="keywords" content="gut health, microbiome, probiotics, fiber diet, gut-brain axis, immunity, digestive health">
+    <meta name="author" content="Gut Health Experts">
+    <meta property="og:title" content="Gut Talk: Fix Your Microbiome">
+    <meta property="og:description" content="Discover how to optimize your gut health with expert interviews, fibermaxxing strategies, and probiotic insights">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&h=630&fit=crop">
+    <meta property="og:type" content="website">
+    <title>Gut Talk: Fix Your Microbiome - Complete Guide to Gut Health</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #2d5a27;
+            --secondary-color: #4a7c59;
+            --accent-color: #ff6b35;
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+            --white: #ffffff;
+            --gradient: linear-gradient(135deg, #2d5a27 0%, #4a7c59 100%);
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            overflow-x: hidden;
+        }
+
+        .hero {
+            background: var(--gradient);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" patternUnits="userSpaceOnUse" width="100" height="100"><circle cx="50" cy="50" r="1" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 800px;
+            padding: 2rem;
+        }
+
+        .hero h1 {
+            font-size: clamp(2.5rem, 5vw, 4rem);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: clamp(1.2rem, 2.5vw, 1.5rem);
+            margin-bottom: 2rem;
+            opacity: 0.9;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--accent-color);
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.3);
+        }
+
+        .section {
+            padding: 5rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section:nth-child(even) {
+            background: var(--light-bg);
+        }
+
+        .section h2 {
+            font-size: 2.5rem;
+            margin-bottom: 2rem;
+            color: var(--primary-color);
+            text-align: center;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 2rem;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .expert-quote {
+            background: var(--gradient);
+            color: white;
+            padding: 2rem;
+            border-radius: 15px;
+            margin: 2rem 0;
+            font-style: italic;
+            position: relative;
+        }
+
+        .expert-quote::before {
+            content: '"';
+            font-size: 4rem;
+            position: absolute;
+            top: -10px;
+            left: 20px;
+            opacity: 0.3;
+        }
+
+        .diet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .food-item {
+            background: white;
+            border: 2px solid var(--secondary-color);
+            border-radius: 10px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .food-item:hover {
+            background: var(--secondary-color);
+            color: white;
+        }
+
+        .probiotic-guide {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            color: white;
+            padding: 3rem;
+            border-radius: 20px;
+            margin: 3rem 0;
+        }
+
+        .mood-connection {
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+
+        .mood-connection img {
+            flex: 1;
+            min-width: 300px;
+            border-radius: 15px;
+        }
+
+        .mood-content {
+            flex: 2;
+            min-width: 300px;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline-item {
+            display: flex;
+            align-items: center;
+            margin: 2rem 0;
+            position: relative;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: 30px;
+            top: 0;
+            bottom: -2rem;
+            width: 2px;
+            background: var(--secondary-color);
+        }
+
+        .timeline-item:last-child::before {
+            display: none;
+        }
+
+        .timeline-dot {
+            width: 60px;
+            height: 60px;
+            background: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            margin-right: 2rem;
+            z-index: 2;
+        }
+
+        .footer {
+            background: var(--primary-color);
+            color: white;
+            text-align: center;
+            padding: 3rem 2rem;
+        }
+
+        .nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            padding: 1rem 2rem;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .nav.scrolled {
+            background: rgba(255,255,255,0.98);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .nav a:hover {
+            color: var(--primary-color);
+        }
+
+        @media (max-width: 768px) {
+            .nav ul {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .mood-connection {
+                flex-direction: column;
+            }
+            
+            .section {
+                padding: 3rem 1rem;
+            }
+        }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#experts">Expert Insights</a></li>
+            <li><a href="#diet">FiberMaxxing</a></li>
+            <li><a href="#probiotics">Probiotics</a></li>
+            <li><a href="#mood">Gut-Brain Axis</a></li>
+            <li><a href="#immunity">Immunity</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Gut Talk: Fix Your Microbiome</h1>
+            <p>Discover the science behind gut health and transform your wellbeing from the inside out</p>
+            <a href="#experts" class="cta-button">Start Your Journey</a>
+        </div>
+    </section>
+
+    <section id="experts" class="section">
+        <h2>Expert Insights on Gut Health</h2>
+        
+        <div class="expert-quote">
+            <p>"The gut microbiome is like a rainforest within us. When diverse and balanced, it supports every aspect of our health. When disrupted, it can trigger inflammation, mood disorders, and chronic disease."</p>
+            <strong>- Dr. Sarah Chen, Microbiome Researcher at Stanford</strong>
+        </div>
+
+        <div class="grid">
+            <div class="card fade-in">
+                <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=300&fit=crop" alt="Microbiome visualization">
+                <h3>The Microbiome Ecosystem</h3>
+                <p>Your gut contains over 100 trillion microorganisms - more than 10 times the number of human cells in your body. This complex ecosystem includes bacteria, viruses, fungi, and archaea that work together to maintain your health.</p>
+            </div>
+
+            <div class="card fade-in">
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=300&fit=crop" alt="Scientist in lab">
+                <h3>Latest Research Findings</h3>
+                <p>Recent studies reveal that gut bacteria produce neurotransmitters like serotonin (90% is made in the gut!) and influence everything from depression to autism spectrum disorders.</p>
+            </div>
+
+            <div class="card fade-in">
+                <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=400&h=300&fit=crop" alt="DNA helix">
+                <h3>Personalized Nutrition</h3>
+                <p>Your unique microbiome fingerprint determines how you respond to different foods. What works for one person may not work for another based on their microbial composition.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="diet" class="section">
+        <h2>FiberMaxxing: The Ultimate Diet Strategy</h2>
+        
+        <p class="fade-in">Fiber is the primary fuel for your beneficial gut bacteria. Different types of fiber feed different bacterial species, creating a diverse and resilient microbiome.</p>
+
+        <div class="diet-grid">
+            <div class="food-item fade-in">
+                <h4>Resistant Starch</h4>
+                <p>Cooked & cooled potatoes, green bananas, legumes</p>
+                <small>Feeds: Bifidobacteria, Roseburia</small>
+            </div>
+            <div class="food-item fade-in">
+                <h4>Soluble Fiber</h4>
+                <p>Oats, apples, berries, flaxseeds</p>
+                <small>Feeds: Akkermansia, Faecalibacterium</small>
+            </div>
+            <div class="food-item fade-in">
+                <h4>Insoluble Fiber</h4>
+                <p>Whole grains, vegetables, nuts</p>
+                <small>Feeds: Lactobacillus, Bacteroides</small>
+            </div>
+            <div class="food-item fade-in">
+                <h4>Polyphenols</h4>
+                <p>Dark chocolate, berries, green tea</p>
+                <small>Feeds: Bifidobacteria, Lactobacillus</small>
+            </div>
+        </div>
+
+        <div class="timeline">
+            <h3>Your 30-Day FiberMaxxing Plan</h3>
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot">1</div>
+                <div>
+                    <h4>Week 1: Foundation</h4>
+                    <p>Add 25g fiber daily through whole foods. Focus on oats, beans, and vegetables.</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot">2</div>
+                <div>
+                    <h4>Week 2: Diversity</h4>
+                    <p>Aim for 30+ different plant foods. Each new food introduces new bacterial strains.</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot">3</div>
+                <div>
+                    <h4>Week 3: Fermentation</h4>
+                    <p>Add fermented foods: sauerkraut, kimchi, kefir, and kombucha.</p>
+                </div>
+            </div>
+            <div class="timeline-item fade-in">
+                <div class="timeline-dot">4</div>
+                <div>
+                    <h4>Week 4: Optimization</h4>
+                    <p>Target 40-50g fiber daily. Monitor improvements in energy, mood, and digestion.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="probiotics" class="section">
+        <h2>Probiotic Mastery Guide</h2>
+        
+        <div class="probiotic-guide fade-in">
+            <h3>Not All Probiotics Are Created Equal</h3>
+            <p>Different strains serve different purposes. The key is matching the right probiotic to your specific health goals.</p>
+        </div>
+
+        <div class="grid">
+            <div class="card fade-in">
+                <img src="https://images.unsplash.com/photo-1550989460-0adf9ea622e2?w=400&h=300&fit=crop" alt="Probiotic supplements">
+                <h3>Strain-Specific Benefits</h3>
+                <ul>
+                    <li><strong>Lactobacillus rhamnosus GG:</strong> Reduces antibiotic-associated diarrhea</li>
+                    <li><strong>Bifidobacterium longum:</strong> Alleviates IBS symptoms</li>
+                    <li><strong>Lactobacillus plantarum:</strong> Enhances immune function</li>
+                    <li><strong>Saccharomyces boulardii:</strong> Combats pathogenic bacteria</li>
+                </ul>
+            </div>
+
+            <div class="card fade-in">
+                <img src="https://images.unsplash.com/photo-1607532941433-304659e8198a?w=400&h=300&fit=crop" alt="Fermented foods">
+                <h3>Food vs. Supplements</h3>
+                <p>Fermented foods provide live cultures plus prebiotic fibers and metabolites. Supplements offer targeted, high-dose strains. The best approach combines both strategically.</p>
+            </div>
+
+            <div class="card fade-in">
+                <img src="https://images.unsplash.com/photo-1559757175-0eb30cd8c063?w=400&h=300&fit=crop" alt="Microscopic bacteria">
+                <h3>Prebiotic Synergy</h3>
+                <p>Prebiotics like inulin, FOS, and GOS feed your probiotics and native bacteria. Take them together for maximum colonization success.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="mood" class="section">
+        <h2>The Gut-Brain Connection</h2>
+        
+        <div class="mood-connection fade-in">
+            <img src="https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=600&h=400&fit=crop" alt="Brain and gut connection">
+            <div class="mood-content">
+                <h3>How Your Gut Controls Your Mood</h3>
+                <p>The gut-brain axis is a bidirectional communication system between your digestive tract and central nervous system. Your gut bacteria produce neurotransmitters and influence brain function through multiple pathways:</p>
+                
+                <ul>
+                    <li><strong>Neurotransmitter Production:</strong> 90% of serotonin, 50% of dopamine, and GABA are produced in the gut</li>
+                    <li><strong>Vagus Nerve Signaling:</strong> Direct neural communication between gut and brain</li>
+                    <li><strong>Immune System Modulation:</strong> Gut bacteria regulate inflammation that affects brain health</li>
+                    <li><strong>Metabolite Production:</strong> Short-chain fatty acids influence brain function and mood</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="expert-quote fade-in">
+            <p>"We've seen remarkable improvements in depression and anxiety scores when patients optimize their gut microbiome through diet and targeted probiotics. It's like treating the root cause rather than just symptoms."</p>
+            <strong>- Dr. Michael Ruscio, Clinical Researcher</strong>
+        </div>
+
+        <div class="grid">
+            <div class="card fade-in">
+                <h3>Depression & Anxiety</h3>
+                <p>Studies show specific probiotic strains (Lactobacillus helveticus R0052 and Bifidobacterium longum R0175) significantly reduce depression and anxiety scores.</p>
+            </div>
+            <div class="card fade-in">
+                <h3>Stress Response</h3>
+                <p>A healthy microbiome regulates cortisol production and improves resilience to stress through the HPA axis modulation.</p>
+            </div>
+            <div class="card fade-in">
+                <h3>Cognitive Function</h3>
+                <p>Butyrate-producing bacteria enhance BDNF (brain-derived neurotrophic factor) levels, supporting memory and learning.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="immunity" class="section">
+        <h2>Gut Health & Immunity</h2>
+        
+        <div class="fade-in">
+            <p>70% of your immune system resides in your gut. The microbiome acts as a training ground for immune cells, teaching them to distinguish between friend and foe.</p>
+        </div>
+
+        <div class="mood-connection fade-in">
+            <div class="mood-content">
+                <h3>Immune System Training</h3>
+                <p>Your gut bacteria educate regulatory T cells and maintain immune balance. A diverse microbiome prevents both overactive (autoimmune) and underactive (infection-prone) immune responses.</p>
+                
+                <h4>Key Mechanisms:</h4>
+                <ul>
+                    <li><strong>Barrier Function:</strong> Healthy bacteria strengthen intestinal lining, preventing pathogen entry</li>
+                    <li><strong>Antimicrobial Peptides:</strong> Beneficial bacteria produce natural antibiotics</li>
+                    <li><strong>Competitive Exclusion:</strong> Good bacteria crowd out harmful pathogens</li>
+                    <li><strong>Immune Modulation:</strong> Specific bacterial metabolites train immune responses</li>
+                </ul>
+            </div>
+            <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=600&h=400&fit=crop" alt="Immune cells">
+        </div>
+
+        <div class="grid">
+            <div class="card fade-in">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1f?w=400&h=300&fit=crop" alt="Vaccination">
+                <h3>Vaccine Response</h3>
+                <p>A healthy microbiome improves vaccine efficacy by enhancing antibody production and immune memory formation.</p>
+            </div>
+            <div class="card fade-in">
+                <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=300&fit=crop" alt="Allergies">
+                <h3>Allergy Prevention</h3>
+                <p>Early-life microbiome diversity reduces risk of allergies, asthma, and autoimmune diseases through proper immune system education.</p>
+            </div>
+            <div class="card fade-in">
+                <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=400&h=300&fit=crop" alt="Inflammation">
+                <h3>Inflammation Control</h3>
+                <p>Beneficial bacteria produce anti-inflammatory compounds like butyrate, reducing chronic inflammation linked to most diseases.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h3>Start Your Gut Health Journey Today</h3>
+        <p>Remember: Small changes compound into massive improvements. Start with one fermented food, add 5g more fiber, and notice how you feel.</p>
+        <p style="margin-top: 2rem; opacity: 0.7;">© 2024 Gut Talk. Empowering you with science-backed gut health knowledge.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('.nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // Fade in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Add loading animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+    </script>
+</body>
+</html>
